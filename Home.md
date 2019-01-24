@@ -25,7 +25,9 @@ Some of the equipment used in the lab were:
 # Test Procedures
 See "Assembly Procedures"
 # Test Results
-
+![](Lab 1-1.JPG)
+![](Lab 1-2.JPG)
+The different measurement devices agree and align with their expected measurements.
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
