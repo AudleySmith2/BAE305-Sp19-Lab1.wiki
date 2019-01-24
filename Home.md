@@ -1,11 +1,12 @@
 # Lab 1 - Well-Equipped
 
-# By: Joe Dvorak
+# By: Audley Smith, Jordan McKinney & Stephen Woolums
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+In this lab, we tested different equipment to become reacquainted with the devices. We tested different resistors and capacitors, verified the output of the DC power station, and verified the function generator output. We also learned how to use github for lab reports.
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+Some materials used were:
+* Four resistors
+* 4 capacitors
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
