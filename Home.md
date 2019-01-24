@@ -33,12 +33,21 @@ Capacitors
 
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab1/blob/master/Lab%201-2.JPG)
 
-The different measurement devices agree and align with their expected measurements.
+Q1: The different measurement devices agree and align with their expected measurements.
+
+DCPS
 
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab1/blob/master/Lab%201-3-1.JPG)
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab1/blob/master/Lab%201-3-2.JPG)
 
-The measurements given by the multimeter match with the voltages shown on the front of the DCPS.
+Q2: The measurements given by the multimeter match with the voltages shown on the front of the DCPS.
+
+Oscilloscope
+
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab1/blob/master/Lab%201-5.JPG)
+
+Q3: The generic DMM was signifigantly off of the proper measurement. This is likely due to issues in the device.
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+The main design decision we made was to keep the amplitude low for the function generator, due to issues in measuring the device at high amplitudes. This choice led to low amplitudes shown, but did not affect the data recording process.
+
+Overall, the equipment worked to a satisfactory level and was capable of handing measurements involving different devices.
