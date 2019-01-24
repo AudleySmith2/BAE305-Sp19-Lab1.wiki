@@ -25,10 +25,20 @@ Some of the equipment used in the lab were:
 # Test Procedures
 See "Assembly Procedures"
 # Test Results
+Resistors
+
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab1/blob/master/Lab%201-1.JPG)
+
+Capacitors
+
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab1/blob/master/Lab%201-2.JPG)
 
 The different measurement devices agree and align with their expected measurements.
 
+![](https://github.com/AudleySmith2/BAE305-Sp19-Lab1/blob/master/Lab%201-3-1.JPG)
+![](https://github.com/AudleySmith2/BAE305-Sp19-Lab1/blob/master/Lab%201-3-2.JPG)
+
+The measurements given by the multimeter match with the voltages shown on the front of the DCPS.
+![](https://github.com/AudleySmith2/BAE305-Sp19-Lab1/blob/master/Lab%201-5.JPG)
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
