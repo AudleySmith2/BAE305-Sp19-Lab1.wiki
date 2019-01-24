@@ -27,6 +27,7 @@ See "Assembly Procedures"
 # Test Results
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab1/blob/master/Lab%201-1.JPG)
 ![](https://github.com/AudleySmith2/BAE305-Sp19-Lab1/blob/master/Lab%201-2.JPG)
+
 The different measurement devices agree and align with their expected measurements.
 
 # Discussion
