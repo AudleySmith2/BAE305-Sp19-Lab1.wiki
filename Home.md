@@ -8,23 +8,24 @@ Some materials used were:
 * Four resistors
 * 4 capacitors
 # Assembly Procedures
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+1. Test the different resistors using a Fluke digital multimeter and a generic digital multimeter.
+2. Test the different capactors using a Fluke digital multimeter and the dedicated capacitance meter.
+3. Test the different voltages outputted by the DCPS, and compare to the values shown on the front of the machine.
+4. Connect the Function generator to the protoboard and the oscilloscope.
+5. Produce a 2kHz wave with the function generator and observe the results with the oscilloscope and multimeters.
+6. Complete the tutorial on github.
 # Test Equipment
 Some of the equipment used in the lab were:
 * Fluke Digital Multimeter
 * Generic Digital Multimeter
+* Dedicated Capacitance Meter
 * Direct Current Power Source
 * Function Generator
 * Oscilloscope
 # Test Procedures
 See "Assembly Procedures"
 # Test Results
-What are your results?
+
+
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
